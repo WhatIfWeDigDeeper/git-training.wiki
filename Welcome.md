@@ -9,7 +9,13 @@ sources
 
 [GH Training: Advanced Git](https://github.com/githubtraining/advanced-git)
 
+Why
 [GH Git Visualization Tool](http://git-school.github.io/visualizing-git/)
+
+How
+[Git out of Trouble](https://services.github.com/on-demand/git-trouble/)
+
+
 
 Training course on Git
 
