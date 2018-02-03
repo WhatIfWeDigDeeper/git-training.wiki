@@ -7,14 +7,14 @@ sources
 
 
 
-[GH Training: Advanced Git](https://github.com/githubtraining/advanced-git)
+
 
 
 |How|Why|
 |:--|:--|
 |[Ry's Git Tutorial](https://smile.amazon.com/Rys-Git-Tutorial-Ryan-Hodson-ebook/dp/B00QFIA5OC)|[ProGit](https://git-scm.com/book/en/v2)|
-|Git Visualization Tool](http://git-school.github.io/visualizing-git/)|[Git out of Trouble](https://services.github.com/on-demand/git-trouble/)|
-|  |  |
+|[Git Visualization Tool](http://git-school.github.io/visualizing-git/)|[Git out of Trouble](https://services.github.com/on-demand/git-trouble/)|
+|[GH Training: Advanced Git](https://github.com/githubtraining/advanced-git)|  |
 |  |  |
 |  |  |
 
