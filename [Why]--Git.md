@@ -7,7 +7,7 @@
 
 Map of keys and values 
     
-    echo “Apple II” | git hash-object -stdin
+    echo “Apple II” | git hash-object —-stdin
 
 
 like 3 mini file systems
