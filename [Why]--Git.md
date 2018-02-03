@@ -5,7 +5,7 @@
 * Fully distributed
 * Able to handle large projects like the Linux kernel efficiently (speed and data size)
 
-Map of keys and values 
+Persistent map of keys and values 
     
     echo “Apple II” | git hash-object —-stdin
 
