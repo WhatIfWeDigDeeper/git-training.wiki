@@ -13,6 +13,8 @@ Persistent map of keys and values
     # print out content of file
     git cat-file sha1 -p
 
+like a high-level versioned, file system that sits on top of your file system.
+Linus Torvalds OS engineer.
 
 like 3 mini file systems
 
