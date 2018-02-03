@@ -7,7 +7,7 @@ sources
 
 [ProGit](https://git-scm.com/book/en/v2)
 
-
+[GH Training: Advanced Git](https://github.com/githubtraining/advanced-git)
 
 
 
