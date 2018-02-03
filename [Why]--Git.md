@@ -9,6 +9,9 @@ Map of keys and values
     
     echo “Apple II” | git hash-object —-stdin
 
+    open .git
+    git cat-file 
+
 
 like 3 mini file systems
 
