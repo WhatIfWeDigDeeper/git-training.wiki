@@ -2,6 +2,13 @@ Welcome to the git-training wiki!
 
 When learning something, there are [two aspects, **how?** and **why?**](http://kut.org/post/how-vs-why-knowledge)
 
+sources
+[Ry's Git Tutorial](https://smile.amazon.com/Rys-Git-Tutorial-Ryan-Hodson-ebook/dp/B00QFIA5OC)
+
+[ProGit](https://git-scm.com/book/en/v2)
+
+
+
 
 
 Training course on Git
