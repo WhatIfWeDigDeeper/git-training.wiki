@@ -10,7 +10,8 @@ Map of keys and values
     echo “Apple II” | git hash-object —-stdin
 
     open .git
-    git cat-file 
+    # print out content of file
+    git cat-file sha1 -p
 
 
 like 3 mini file systems
