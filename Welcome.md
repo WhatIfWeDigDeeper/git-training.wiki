@@ -9,7 +9,7 @@ sources
 
 [GH Training: Advanced Git](https://github.com/githubtraining/advanced-git)
 
-
+[GH Git Visualization Tool](http://git-school.github.io/visualizing-git/)
 
 Training course on Git
 
