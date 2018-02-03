@@ -1,6 +1,6 @@
 Welcome to the git-training wiki!
 
-When learning something, there are [two aspects, how? and why?](http://kut.org/post/how-vs-why-knowledge)
+When learning something, there are [two aspects, **how?** and **why?**](http://kut.org/post/how-vs-why-knowledge)
 
 
 
