@@ -9,3 +9,11 @@ _Write config settings_
 
     git config --global user.name "Your Name"
     git config --global user.email your.email@gmail.com
+
+### Editor
+
+    git config --global core.editor atom|subl|emacs
+
+[Windows](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)    
+    
+    git config --global core.editor "'C:/Program Files/Notepad++/notepad++.exe' -multiInst -nosession"
