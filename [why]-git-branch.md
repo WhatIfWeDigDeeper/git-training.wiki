@@ -1,0 +1,1 @@
+branch is a reference to a commit.  Stored in .git/refs folder.
