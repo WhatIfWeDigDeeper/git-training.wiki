@@ -10,6 +10,5 @@ _[Bash Git Prompt](https://github.com/magicmonty/bash-git-prompt)_
 _[Windows PowerShell PoshGit](http://dahlbyk.github.io/posh-git/)_
 
 
-tree for shell
-
+    # tree for shell
     sudo port install tree
