@@ -18,8 +18,11 @@ _Write config settings_
     
     git config --global core.editor "'C:/Program Files/Notepad++/notepad++.exe' -multiInst -nosession"
 
-### Mergetool
+### Mergetool and Diff Tool
 
+* [Stack Overflow question](https://stackoverflow.com/questions/6412516/configuring-diff-tool-with-gitconfig)
+* [git difftool](https://git-scm.com/docs/git-difftool)
+* [git mergetool](https://git-scm.com/docs/git-mergetool)
 
 ***
 
