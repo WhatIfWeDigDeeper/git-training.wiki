@@ -17,3 +17,5 @@ _Write config settings_
 [Windows](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)    
     
     git config --global core.editor "'C:/Program Files/Notepad++/notepad++.exe' -multiInst -nosession"
+
+### Mergetool
