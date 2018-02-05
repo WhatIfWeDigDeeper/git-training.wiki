@@ -12,8 +12,9 @@ sources
 
 |How|Why|
 |:--|:--|
+[Mastering Git](https://app.pluralsight.com/library/courses/mastering-git/table-of-contents)|[How Git Works](https://app.pluralsight.com/library/courses/how-git-works/table-of-contents)
 |[Ry's Git Tutorial](https://smile.amazon.com/Rys-Git-Tutorial-Ryan-Hodson-ebook/dp/B00QFIA5OC)|[ProGit](https://git-scm.com/book/en/v2)|
-|[Git Visualization Tool](http://git-school.github.io/visualizing-git/)|[Git out of Trouble](https://services.github.com/on-demand/git-trouble/)|
+|[Git out of Trouble](https://services.github.com/on-demand/git-trouble/)|[Git Visualization Tool](http://git-school.github.io/visualizing-git/)
 |[GH Training: Advanced Git](https://github.com/githubtraining/advanced-git)|  |
 |  |  |
 |  |  |
