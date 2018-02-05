@@ -24,7 +24,7 @@ like 3 mini file systems
     #cd
     git checkout
 
-    new/mkdir
+    #mkdir
     git checkout -b
 
 
