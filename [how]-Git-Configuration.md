@@ -19,3 +19,10 @@ _Write config settings_
     git config --global core.editor "'C:/Program Files/Notepad++/notepad++.exe' -multiInst -nosession"
 
 ### Mergetool
+
+
+***
+
+## Git ignore
+
+  [.gitignore](https://gist.github.com/subfuzion/db7f57fff2fb6998a16c)
